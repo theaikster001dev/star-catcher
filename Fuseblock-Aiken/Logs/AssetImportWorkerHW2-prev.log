@@ -1,0 +1,478 @@
+Unity Editor version:    6000.6.8f1 (237b6593792b)
+Branch:                  6000.6/respin/6000.6.8f1-b6138bef9630
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 27.2.1 (Build 26B131)
+Darwin version:          27.2.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        65536 MB
+Date:                    2026-12-11T22:45:11Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-njblost" at "2026-12-11T22:45:11.270372Z"
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              7b256eccab6443fa8f3e8758299d5f2c
+  Correlation Id:          06560ce8dd05998d7474951ba7a0e292
+  External correlation Id: 7371184552965445443
+  Machine Id:              e+BY92tPuMkyqGh88SU+MDC6QXI=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-njblost" (connect: 0.00s, validation: 0.00s, handshake: 0.02s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-njblost-notifications" at "2026-12-11T22:45:11.295163Z"
+[Licensing::Module] Licensing Background thread has ended after 0.02s
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/6000.6.8f1/Unity.app/Contents/MacOS/Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW2
+-projectPath
+/Users/njblost/GitHub/Unity-C-sharp/Fuseblock/Fuseblock-Aiken/Fuseblock-Aiken
+-logFile
+Logs/AssetImportWorkerHW2.log
+-srvPort
+60240
+-parentPid
+73026
+-analyticsCloudUserId
+16767753109163
+-analyticsLocalProjectId
+691ea0ad2307241129219dd5adec77c6
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+b663baa1637a31b1e86755ccd1b9888668075861
+-cbmMachineId
+e+BY92tPuMkyqGh88SU+MDC6QXI=
+-licensingIpc
+LicenseClient-njblost
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-metal
+-name AssetImport
+Successfully changed project path to: /Users/njblost/GitHub/Unity-C-sharp/Fuseblock/Fuseblock-Aiken/Fuseblock-Aiken
+/Users/njblost/GitHub/Unity-C-sharp/Fuseblock/Fuseblock-Aiken/Fuseblock-Aiken
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [8672531200]  Target information:
+
+Player connection [8672531200]  * "[IP] 192.168.68.64 [Port] 0 [Flags] 2 [Guid] 2706104372 [EditorId] 2706104372 [Version] 1048832 [Id] OSXEditor(0,NJSMS4.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8672531200]  * "[IP] 192.168.68.83 [Port] 0 [Flags] 2 [Guid] 2706104372 [EditorId] 2706104372 [Version] 1048832 [Id] OSXEditor(0,NJSMS4.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8672531200]  * "[IP] 169.254.41.11 [Port] 0 [Flags] 2 [Guid] 2706104372 [EditorId] 2706104372 [Version] 1048832 [Id] OSXEditor(0,NJSMS4.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8672531200] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8672531200] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: d54238ed53b22c76885ac2925757e89f
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052672
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.8f1 (237b6593792b)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/6000.6.8f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/njblost/GitHub/Unity-C-sharp/Fuseblock/Fuseblock-Aiken/Fuseblock-Aiken/Assets
+Forcing GfxDevice: Metal
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+ preferred device: Apple M4 Max (high power)
+Metal devices available: 1
+0: Apple M4 Max (high power)
+Using device Apple M4 Max (high power)
+Initializing Metal device caps: Apple M4 Max
+Mac GPU Family: 2
+Apple GPU Family: 9
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/6000.6.8f1/Unity.app/Contents/Resources/Scripting/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/6000.6.8f1/Unity.app/Contents/Resources/Scripting/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/Applications/Unity/Hub/Editor/6000.6.8f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Hub/Editor/6000.6.8f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56132
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.8f1/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Registered in 0.000476 seconds.
+Native extension for OSXStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.239 seconds
+Domain Reload Profiling: 470ms
+	BeginReloadAssembly (40ms)
+	RebuildCommonClasses (3ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (155ms)
+		LoadAssemblies (39ms)
+		TypeCache.Refresh (109ms)
+			TypeCache.ScanAssembly (101ms)
+		AnalyzeDomain (0ms)
+	FinalizeReload (240ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (49ms)
+			ProcessInitializeOnLoadAttributes (42ms)
+			ProcessInitializeOnLoadMethodAttributes (96ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 16767753109163-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[CoreBusinessMetrics] Unexpected thread when updating session info.
+[CoreBusinessMetrics] Unexpected thread when updating session info.
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for OSXStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.345 seconds
+Domain Reload Profiling: 688ms
+	BeginReloadAssembly (89ms)
+		DisableScriptedObjects (4ms)
+		CreateAndSetChildDomain (12ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (222ms)
+		LoadAssemblies (95ms)
+		TypeCache.Refresh (72ms)
+			TypeCache.ScanAssembly (64ms)
+		AnalyzeDomain (22ms)
+			BuildScriptInfoCaches (20ms)
+	FinalizeReload (346ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (52ms)
+			ProcessInitializeOnLoadAttributes (133ms)
+			ProcessInitializeOnLoadMethodAttributes (30ms)
+		AwakeInstancesAfterBackupRestoration (3ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Launching external process: /Applications/Unity/Hub/Editor/6000.6.8f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Launched and connected shader compiler UnityShaderCompiler after 0.01 seconds
+Unloading 65 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4659 unused Assets / (9.3 MB). Loaded Objects now: 5521.
+Memory consumption went from 163.5 MB to 154.2 MB.
+Total: 5.719625 ms (FindLiveObjects: 0.312250 ms CreateObjectMapping: 0.073250 ms MarkObjects: 3.751583 ms  DeleteObjects: 1.524875 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 64 unused Assets / (5.5 MB). Loaded Objects now: 5521.
+Memory consumption went from 158.4 MB to 152.9 MB.
+Total: 5.647333 ms (FindLiveObjects: 0.185625 ms CreateObjectMapping: 0.039792 ms MarkObjects: 4.496292 ms  DeleteObjects: 0.851208 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:40.355127Z
+  Time since last request: 916167.0109579579439 seconds.
+  importAddress: GUID: 9e0bef6ee88844e4886dabed71e49afd - Path: Assets/GrassWorld-Aiken.unitypackage - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9e0bef6ee88844e4886dabed71e49afd - Path: Assets/GrassWorld-Aiken.unitypackage - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9e0bef6ee88844e4886dabed71e49afd' -> (Import Result ID: '948e200497c0297736a60ad45d101d70') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f25d2b7ac6e98bcc704ff9de7ead19ea DependenciesID=10ae6b87041d6ad0a74d29ff10bd3c77 StaticDependenciesID=d7ca7d6833885432a2af534e3d44796f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 64 unused Assets / (5.5 MB). Loaded Objects now: 5523.
+Memory consumption went from 159.7 MB to 154.2 MB.
+Total: 4.610166 ms (FindLiveObjects: 0.191625 ms CreateObjectMapping: 0.045125 ms MarkObjects: 3.589708 ms  DeleteObjects: 0.724875 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:47.3918Z
+  Time since last request: 6.988937542 seconds.
+  importAddress: GUID: 4190d6a27446746ee8f36632d2750b6b - Path: Assets/GrassWorld/Textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4190d6a27446746ee8f36632d2750b6b - Path: Assets/GrassWorld/Textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4190d6a27446746ee8f36632d2750b6b' -> (Import Result ID: 'd499b93d97e5d07ee634898472dcdb26') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9743fe2b0f86bfe46ec6bbbd8c0dd95 DependenciesID=97438f0bd3b3d0bdb1e1e8283b06371e StaticDependenciesID=7850bc6346b5ead8e53c022699a77d1e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:47.399377Z
+  Time since last request: 0.000052208 seconds.
+  importAddress: GUID: 29dba3eb2a12f46aebc0e0a8c88aff09 - Path: Assets/GrassWorld/Materials/Sky.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 29dba3eb2a12f46aebc0e0a8c88aff09 - Path: Assets/GrassWorld/Materials/Sky.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 29dba3eb2a12f46aebc0e0a8c88aff09' -> (Import Result ID: 'e6b406b61eaf48f64f58c85f631bb0a5') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=667c68e8143c00119024340debdab7fa DependenciesID=5efa43f470abdab922baaec35d18ced5 StaticDependenciesID=67f3ab375f5f9bc30b06c7aff4d8033c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:47.415703Z
+  Time since last request: 0.000321125 seconds.
+  importAddress: GUID: 06890a77f983b4d648e1d2a3936ee287 - Path: Assets/GrassWorld/Textures/Grass dark.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 06890a77f983b4d648e1d2a3936ee287 - Path: Assets/GrassWorld/Textures/Grass dark.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 06890a77f983b4d648e1d2a3936ee287' -> (Import Result ID: '0226dc78fc44cb372eba646d6a5d0640') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e7cc322101d4d2ce18f26aaa61771e0 DependenciesID=e57eaafe257d7883ef3810dc60246db1 StaticDependenciesID=b4f327ffa9f82999dca271fdecb84907 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:47.441234Z
+  Time since last request: 0.000184833 seconds.
+  importAddress: GUID: 84cb3d57a725f41ee91f3e1d9c05f2b0 - Path: Assets/GrassWorld - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 84cb3d57a725f41ee91f3e1d9c05f2b0 - Path: Assets/GrassWorld - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 84cb3d57a725f41ee91f3e1d9c05f2b0' -> (Import Result ID: 'e42695c8289b47a95074977cfa756704') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=47e4767c65924054efbf0cbed481cb2f DependenciesID=a5adb765c20ace636c003e154743337f StaticDependenciesID=7d2f43ebad54ea0b17ec427a1ef84bbd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:47.447976Z
+  Time since last request: 0.00016925 seconds.
+  importAddress: GUID: 591d84002c4a44ee1823ca9c068905da - Path: Assets/GrassWorld/Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 591d84002c4a44ee1823ca9c068905da - Path: Assets/GrassWorld/Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 591d84002c4a44ee1823ca9c068905da' -> (Import Result ID: '10c783d9ce60fba52f3d6dc1be2199c3') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2ba97a38181d4d2ba507e6c36b79116f DependenciesID=fc5fda1ff17b1394594fda6bc8304248 StaticDependenciesID=2f002c3a756fce74fa0e431a4549a09e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:47.454452Z
+  Time since last request: 0.000185417 seconds.
+  importAddress: GUID: 89c01ca8f9df346a19abed4e96752a05 - Path: Assets/GrassWorld/Materials/Grass side.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 89c01ca8f9df346a19abed4e96752a05 - Path: Assets/GrassWorld/Materials/Grass side.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 89c01ca8f9df346a19abed4e96752a05' -> (Import Result ID: 'b3866b0272cec7c1317f4e95716c0b5e') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d52f3cb1dac541328a7c6b4174060c3 DependenciesID=0bed05dc8ebec940b14a3d65e1384d99 StaticDependenciesID=8c92ba0f9493e9e89c7f46ce72fae910 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:47.464595Z
+  Time since last request: 0.000158 seconds.
+  importAddress: GUID: 9c3c19c8f1a2b4db29c093217f114cfd - Path: Assets/GrassWorld/Meshes - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9c3c19c8f1a2b4db29c093217f114cfd - Path: Assets/GrassWorld/Meshes - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9c3c19c8f1a2b4db29c093217f114cfd' -> (Import Result ID: '7b58d761ef708c72746b64b24a88cabf') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d455c2ab345652de55c22ba942cbf981 DependenciesID=139891c71fafe32b45f9fc1a0bcc9f8a StaticDependenciesID=22d34ef8b0d0fc688ed005554d0dd2ef 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:47.470674Z
+  Time since last request: 0.000168167 seconds.
+  importAddress: GUID: 24d098479ba2e49e6a0593dc72948c79 - Path: Assets/GrassWorld/Materials/Grass dark.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 24d098479ba2e49e6a0593dc72948c79 - Path: Assets/GrassWorld/Materials/Grass dark.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 24d098479ba2e49e6a0593dc72948c79' -> (Import Result ID: '5b37d53ea4ce4ca93370356c22c8bce3') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c6c84270807c2ae5b55290b8bc7890e2 DependenciesID=99d76a170788f612d59163e3fae2b265 StaticDependenciesID=d1062180de27d1901ffc3dea0691677a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:47.477444Z
+  Time since last request: 0.000161416 seconds.
+  importAddress: GUID: b5878df714b0047c1be75b2743716ed1 - Path: Assets/GrassWorld/Materials/Grass light.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b5878df714b0047c1be75b2743716ed1 - Path: Assets/GrassWorld/Materials/Grass light.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b5878df714b0047c1be75b2743716ed1' -> (Import Result ID: 'd321e4171d06923c99526a8643863dfc') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b8602e16c0df4d68cfdc633bc5279a5 DependenciesID=405a4fcbbe6de170a9d4394bf1689d51 StaticDependenciesID=485f038d2d39fb352edbe590e8eef4b9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:47.484292Z
+  Time since last request: 0.000161 seconds.
+  importAddress: GUID: e16c6a171e5fc42f9baab1a08f826317 - Path: Assets/GrassWorld/Materials/Dirt.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e16c6a171e5fc42f9baab1a08f826317 - Path: Assets/GrassWorld/Materials/Dirt.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e16c6a171e5fc42f9baab1a08f826317' -> (Import Result ID: '4b6ce079da938f9abefee14fd0b6cb3b') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fb2dc66aa1cb69e96b306ff5fa481987 DependenciesID=43fd260d1fd03631fd1729d65a146c08 StaticDependenciesID=79eb2a6ae84c2a4f97c32a80f9fc3064 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4648 unused Assets / (7.8 MB). Loaded Objects now: 5523.
+Memory consumption went from 162.8 MB to 155.0 MB.
+Total: 5.324500 ms (FindLiveObjects: 0.285209 ms CreateObjectMapping: 0.073792 ms MarkObjects: 3.749791 ms  DeleteObjects: 1.160334 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:45:58.859034Z
+  Time since last request: 11.368351083 seconds.
+  importAddress: GUID: 392d9df69af764eb3835470f42895a4b - Path: Assets/GrassWorld/Scripts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 392d9df69af764eb3835470f42895a4b - Path: Assets/GrassWorld/Scripts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 392d9df69af764eb3835470f42895a4b' -> (Import Result ID: '3876946ed1f5b03f0e76671eef47d072') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9539fb56f8b49b8a4a84dab5131f80aa DependenciesID=cf4c8906bebfaaeb5277efdd04f48a07 StaticDependenciesID=0de081d7ceda110f2acae2f1b585d33b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+Thread 0x17fd37000 may have been prematurely finalized
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for OSXStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.364 seconds
+Domain Reload Profiling: 684ms
+	BeginReloadAssembly (90ms)
+		DisableScriptedObjects (4ms)
+		CreateAndSetChildDomain (18ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (196ms)
+		LoadAssemblies (102ms)
+		TypeCache.Refresh (5ms)
+		AnalyzeDomain (57ms)
+			BuildScriptInfoCaches (56ms)
+	FinalizeReload (365ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (55ms)
+			ProcessInitializeOnLoadAttributes (126ms)
+			ProcessInitializeOnLoadMethodAttributes (32ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4656 unused Assets / (7.3 MB). Loaded Objects now: 5574.
+Memory consumption went from 179.6 MB to 172.3 MB.
+Total: 5.667083 ms (FindLiveObjects: 0.279459 ms CreateObjectMapping: 0.080083 ms MarkObjects: 3.935417 ms  DeleteObjects: 1.316042 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:46:08.620953Z
+  Time since last request: 9.754064666 seconds.
+  importAddress: GUID: 4339eb5d7d15b4b15a85cab271b9ca29 - Path: Assets/GrassWorld/Look.asset - Importer: PreviewImporter
+Importing 'GUID: 4339eb5d7d15b4b15a85cab271b9ca29 - Path: Assets/GrassWorld/Look.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4339eb5d7d15b4b15a85cab271b9ca29' -> (Import Result ID: 'e4b1b146d7e1fbd09a0a1624706af5dd') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=29f2567b1097d3dcb4f3706c9668b258 DependenciesID=d7b86c4a3f774c5bfab89406aba60388 StaticDependenciesID=d5329723e650d270baaaaee991801b5e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:46:09.897858Z
+  Time since last request: 1.259230667 seconds.
+  importAddress: GUID: 71e659754585a42e28b5629827723488 - Path: Assets/GrassWorld/Meshes/Grass tufts.asset - Importer: PreviewImporter
+Importing 'GUID: 71e659754585a42e28b5629827723488 - Path: Assets/GrassWorld/Meshes/Grass tufts.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 71e659754585a42e28b5629827723488' -> (Import Result ID: '8804a764aa9983bb813f43304c547ed7') in 0.501 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c52198e1e34b56168e2146abd39b7801 DependenciesID=e6533450b964ada1aaa0efcfaa40c3e0 StaticDependenciesID=5d40f1716187ad6906d410e1cc2d7412 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:46:11.345128Z
+  Time since last request: 0.939809208 seconds.
+  importAddress: GUID: e2b753a80677d4792b45d42428ab5183 - Path: Assets/GrassWorld/Textures/Dirt.png - Importer: PreviewImporter
+Importing 'GUID: e2b753a80677d4792b45d42428ab5183 - Path: Assets/GrassWorld/Textures/Dirt.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e2b753a80677d4792b45d42428ab5183' -> (Import Result ID: 'cad1cb577b2439f8fccdace9dd2f916b') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d69e2127612a554da92d01553c4d238e DependenciesID=c005cbaf2d19a8b53ca2145eff4adaea StaticDependenciesID=eb27cb2e0445b93f7e1875e73b91e539 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T22:46:11.362118Z
+  Time since last request: 0.000042167 seconds.
+  importAddress: GUID: e7cb201f81b9f4b62b5a42bbff33c947 - Path: Assets/GrassWorld/Textures/Grass tufts.png - Importer: PreviewImporter
+Importing 'GUID: e7cb201f81b9f4b62b5a42bbff33c947 - Path: Assets/GrassWorld/Textures/Grass tufts.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e7cb201f81b9f4b62b5a42bbff33c947' -> (Import Result ID: '52467e00667329f37d0fdc66f0d605ad') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8d4846199bf2e19524cac933efcfcd11 DependenciesID=a7e541f86d8f21ac745aafed155bc0a2 StaticDependenciesID=96877e4ab5d18969ca8a88984eca0d22 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 63 unused Assets / (5.5 MB). Loaded Objects now: 5588.
+Memory consumption went from 166.6 MB to 161.2 MB.
+Total: 5.277042 ms (FindLiveObjects: 0.181917 ms CreateObjectMapping: 0.042333 ms MarkObjects: 4.202292 ms  DeleteObjects: 0.791541 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+Thread 0x179df7000 may have been prematurely finalized
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

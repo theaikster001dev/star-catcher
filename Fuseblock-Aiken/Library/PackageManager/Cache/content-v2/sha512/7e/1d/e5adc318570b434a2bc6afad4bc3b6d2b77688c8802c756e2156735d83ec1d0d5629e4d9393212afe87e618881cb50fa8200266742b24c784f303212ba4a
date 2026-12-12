@@ -1,0 +1,1 @@
+{"status":"Valid","reason":"Signature is ok","isLegacy":false,"attestation":{"version":1,"format":"archive","integrity":"sha256-WrFo3m4LV63eSkMHcObNxZYbLbRwtPLmkX0eIvngSF8=","packageName":"com.unity.ai.assistant","packageVersion":"2.23.0-pre.1","publishingChannel":"unity","entitlementKeys":[],"artifactType":"upmPackage"}}

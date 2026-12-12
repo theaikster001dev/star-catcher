@@ -1,0 +1,29 @@
+{
+  "name": "com.unity.ai.assistant",
+  "displayName": "Assistant",
+  "version": "2.23.0-pre.1",
+  "unity": "6000.0",
+  "description": "Assistant is a generative AI tool integrated into the Unity Editor to explore ideas, answer questions, and perform actions directly in the project. Use natural-language prompts to interact with Assistant in a conversation-based interface. Depending on the mode you choose, Assistant can either provide guidance or take action in your scene and assets.\n\nAsk\nFocuses on explanation and guidance. Assistant answers questions, suggests workflows, and inspects your project using read-only tools without modifying your content.\n\nAgent\nFocuses on action. Assistant can create, modify, or remove objects and assets by calling the Unity Editor tools. All actions respect your permission settings and require approval when needed.\n\nAssistant is designed to be project-aware, helping you work more efficiently without leaving the Unity Editor. It also provides tools for adding generative AI to Unity asset workflows.",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.2d.sprite": "1.0.0",
+    "com.unity.mathematics": "1.3.2",
+    "com.unity.nuget.mono-cecil": "1.11.5"
+  },
+  "unityRelease": "60f1",
+  "_upm": {
+    "changelog": "### Fixed\n\n- A new third-party agent chat is no longer deleted when 20 chats of that agent are favorites.\n- Agent tools now receive their declared default for optional parameters the agent sends as null, instead of 0, false or null. The 0 made asset generation fail with \"Reference image with InstanceID 0 does not exist\".\n- Cursor agent no longer stays in \"Reasoning...\" when it creates a plan in Plan mode; the plan is shown for approval and saved to Assets/Plans.\n- Deleting an animation clip while it is being generated no longer throws a NullReferenceException.\n- Deleting, renaming or favoriting a chat of another agent now acts on that chat instead of failing or doing nothing.\n- Editor crash on exit after a batchmode test run on Unity 7, caused by tool permission validation calling a Unity API off the main thread.\n- In direct MCP mode, the relay answers tools/list right away while Unity is still connecting, so MCP clients no longer drop the connection at startup.\n- MCP servers whose tools use JSON Schema union types (such as `[\"boolean\", \"null\"]`) now start instead of failing with an InvalidCastException.\n- No \"Invalid AssetDatabase path\" warning when the agent edits a file using an absolute path; assets under the project folder given by absolute path now get a working link in the Completed actions list.\n- Parallel `CodeEdit` calls on the same file no longer lose an edit or fail with \"Sharing violation on path\".\n- Text typed in the prompt field is kept when switching to or from a third-party agent.\n- The chat's UI preview shows labels, buttons and other built-in controls again on Unity versions that moved them to UnityEngine.UIElementsControlsModule."
+  },
+  "upmCi": {
+    "footprint": "f0d1aa18bc7e480d755eb4d777f8fa8c3432cf87"
+  },
+  "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.ai.assistant@2.23/manual/index.html",
+  "repository": {
+    "url": "https://github.cds.internal.unity3d.com/unity/muse-editor.git",
+    "type": "git",
+    "revision": "94f7bda7085e45c48f59e1570ceb8deed84133ac"
+  },
+  "_fingerprint": "43cad7a9f577b4547cb89648ed26ce65934e65c5"
+}

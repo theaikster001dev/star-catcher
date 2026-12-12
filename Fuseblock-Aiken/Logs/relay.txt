@@ -1,0 +1,21 @@
+[2026-12-11T23:00:13.295Z] [INFO] relay.startup port=9002 mcpClientPort=9003 editorPid=74743
+[2026-12-11T23:00:13.295Z] [INFO] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.100)
+[2026-12-11T23:00:13.304Z] [INFO] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=1 bundledCAs=118
+[2026-12-11T23:00:13.305Z] [INFO] log Starting relay server...
+[2026-12-11T23:00:13.305Z] [INFO] log Command line arguments: ["bun","/$bunfs/root/relay_mac_arm64","--relay","--port","9002","--mcp-client-port","9003","--editor-pid","74743","--shutdown-delay","180","--log-dir","/Users/njblost/GitHub/Unity-C-sharp/Fuseblock/Fuseblock-Aiken/Fuseblock-Aiken/Logs"]
+[2026-12-11T23:00:13.305Z] [INFO] log Parsed config: {"port":9002,"mcpClientPort":9003,"editorPid":"74743","shutdownDelaySeconds":180}
+[2026-12-11T23:00:13.306Z] [INFO] log Initializing relay components...
+[2026-12-11T23:00:13.307Z] [INFO] log Creating RelayEditor...
+[2026-12-11T23:00:13.309Z] [INFO] log WebSocket server started
+[2026-12-11T23:00:13.310Z] [INFO] log Relay server initialization completed
+[2026-12-11T23:00:13.310Z] [INFO] log MCP Client initialized at port: 9003
+[2026-12-11T23:00:13.312Z] [INFO] log Unity MCP Relay server started | Port: 9003 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-12-11T23:00:13.381Z] [INFO] log Unity client connected with ID: editor-74743-juga2o (relay 1.0.12-build.100)
+[2026-12-11T23:00:13.381Z] [INFO] connection.established clientId=editor-74743-juga2o port=9002
+[2026-12-11T23:00:13.414Z] [DEBUG] message.received type=gateway/providers_request
+[2026-12-11T23:00:13.414Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-12-11T23:00:13.423Z] [DEBUG] log [validate] Found Claude CLI at: /Users/njblost/.local/bin/claude
+[2026-12-11T23:00:13.529Z] [INFO] log [shell-env] PATH augmented with shell environment (23 entries)
+[2026-12-11T23:00:13.558Z] [DEBUG] log [provider-version] Claude version from /Users/njblost/.local/bin/claude: 2.1.329
+[2026-12-11T23:00:13.558Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"claude-code","version":"2.1.329","isCustom":false},{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-12-11T23:00:13.558Z] [DEBUG] log Sent provider versions: 3 providers
